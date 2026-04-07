@@ -19,7 +19,7 @@ export default function Intermediaries() {
       id: crypto.randomUUID(), ...form, specialisms: form.specialisms.split(',').map(s => s.trim()).filter(Boolean),
       dealCount: 0, lastContact: '', createdAt: new Date().toISOString(),
     });
-    addLog({ id: crypto.randomUUID(), action: `Added intermediary: ${form.name}`, detail: form.type, timestamp: new Date().toISOString() });
+    addLog({ id: crypto.randomUUID(), action: `Added intermediary: ${form.name}`, detail: form.type, timestamp: new Date().toISOString(), type: 'success' });
     setForm({ name: '', type: 'broker', firm: '', email: '', phone: '', linkedin: '', location: '', specialisms: '', notes: '' });
     setShowAdd(false);
   };
